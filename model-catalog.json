@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T06:51:31.511530Z",
+  "updated_at": "2026-12-01T01:21:54.594766Z",
   "metadata": {
     "source": "auto-generated from OpenRouter /v1/models via GitHub Actions"
   },
@@ -192,10 +192,6 @@
         },
         {
           "id": "anthropic/claude-sonnet-4.5",
-          "description": ""
-        },
-        {
-          "id": "anthropic/claude-sonnet-4.5:batch",
           "description": ""
         },
         {
@@ -491,11 +487,11 @@
           "description": ""
         },
         {
-          "id": "inclusionai/ling-3.0-tiny",
+          "id": "inclusionai/ling-3.1-flash",
           "description": ""
         },
         {
-          "id": "inclusionai/ling-3.1-flash",
+          "id": "inclusionai/ling-3.2-air",
           "description": ""
         },
         {
@@ -720,14 +716,6 @@
         },
         {
           "id": "motif-technologies/motif-3",
-          "description": ""
-        },
-        {
-          "id": "nex-agi/nex-n2.5-pro",
-          "description": ""
-        },
-        {
-          "id": "nex-agi/nex-n2.6",
           "description": ""
         },
         {
@@ -1395,6 +1383,10 @@
           "description": ""
         },
         {
+          "id": "stepfun/step-5",
+          "description": ""
+        },
+        {
           "id": "stepfun/step-5-preview",
           "description": ""
         },
@@ -1547,10 +1539,6 @@
           "description": ""
         },
         {
-          "id": "z-ai/glm-5.2:batch",
-          "description": ""
-        },
-        {
           "id": "z-ai/glm-5.3",
           "description": ""
         },
@@ -1611,7 +1599,19 @@
           "description": ""
         },
         {
+          "id": "~google/gemini-carbon-latest",
+          "description": ""
+        },
+        {
           "id": "~google/gemini-flash-latest",
+          "description": ""
+        },
+        {
+          "id": "~google/gemini-hydrogen-latest",
+          "description": ""
+        },
+        {
+          "id": "~google/gemini-neon-latest",
           "description": ""
         },
         {
@@ -1620,6 +1620,10 @@
         },
         {
           "id": "~moonshotai/kimi-latest",
+          "description": ""
+        },
+        {
+          "id": "~moonshotai/kimi-pro-latest",
           "description": ""
         },
         {
