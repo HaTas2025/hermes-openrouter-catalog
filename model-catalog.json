@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T01:32:08.633344Z",
+  "updated_at": "2026-12-03T06:30:54.612280Z",
   "metadata": {
     "source": "auto-generated from OpenRouter /v1/models via GitHub Actions"
   },
@@ -47,11 +47,19 @@
           "description": "free"
         },
         {
-          "id": "recursive/flint-v1.0:free",
+          "id": "particle-ai/particle-1:free",
+          "description": "free"
+        },
+        {
+          "id": "recursive/flint-v1.1:free",
           "description": "free"
         },
         {
           "id": "scaledown/toolcall:free",
+          "description": "free"
+        },
+        {
+          "id": "~recursive/flint-latest:free",
           "description": "free"
         },
         {
@@ -323,6 +331,10 @@
           "description": ""
         },
         {
+          "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+          "description": ""
+        },
+        {
           "id": "deepseek/deepseek-v4.1-flash:batch",
           "description": ""
         },
@@ -488,10 +500,6 @@
         },
         {
           "id": "inclusionai/ling-3.2-air",
-          "description": ""
-        },
-        {
-          "id": "inclusionai/ling-3.2-flash",
           "description": ""
         },
         {
@@ -679,10 +687,6 @@
           "description": ""
         },
         {
-          "id": "moonshotai/kimi-k2-0905",
-          "description": ""
-        },
-        {
           "id": "moonshotai/kimi-k2.5",
           "description": ""
         },
@@ -747,10 +751,6 @@
           "description": ""
         },
         {
-          "id": "openai/gpt-4-turbo:batch",
-          "description": ""
-        },
-        {
           "id": "openai/gpt-4.1",
           "description": ""
         },
@@ -764,10 +764,6 @@
         },
         {
           "id": "openai/gpt-4.1-nano",
-          "description": ""
-        },
-        {
-          "id": "openai/gpt-4.1-nano:batch",
           "description": ""
         },
         {
@@ -1131,19 +1127,11 @@
           "description": ""
         },
         {
-          "id": "openai/o3-mini:batch",
-          "description": ""
-        },
-        {
           "id": "openai/o3-pro",
           "description": ""
         },
         {
           "id": "openai/o3:batch",
-          "description": ""
-        },
-        {
-          "id": "openai/o4-mini:batch",
           "description": ""
         },
         {
@@ -1383,10 +1371,6 @@
           "description": ""
         },
         {
-          "id": "stepfun/step-5-preview",
-          "description": ""
-        },
-        {
           "id": "tencent/hy3",
           "description": ""
         },
@@ -1428,10 +1412,6 @@
         },
         {
           "id": "upstage/solar-mini-4-5",
-          "description": ""
-        },
-        {
-          "id": "upstage/solar-mini4",
           "description": ""
         },
         {
@@ -1547,6 +1527,10 @@
           "description": ""
         },
         {
+          "id": "z-ai/glm-5.3-flash:tee",
+          "description": ""
+        },
+        {
           "id": "z-ai/glm-5.3-flashx",
           "description": ""
         },
@@ -1560,6 +1544,10 @@
         },
         {
           "id": "z-ai/glm-5.3:batch",
+          "description": ""
+        },
+        {
+          "id": "z-ai/glm-5.4",
           "description": ""
         },
         {
@@ -1584,6 +1572,10 @@
         },
         {
           "id": "~deepseek/deepseek-flash-latest",
+          "description": ""
+        },
+        {
+          "id": "~deepseek/deepseek-flash-latest:tee",
           "description": ""
         },
         {
@@ -1648,6 +1640,10 @@
         },
         {
           "id": "~z-ai/glm-flash-latest",
+          "description": ""
+        },
+        {
+          "id": "~z-ai/glm-flash-latest:tee",
           "description": ""
         },
         {
