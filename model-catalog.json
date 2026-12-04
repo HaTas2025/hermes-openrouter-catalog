@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T06:30:54.612280Z",
+  "updated_at": "2026-12-04T07:35:10.133224Z",
   "metadata": {
     "source": "auto-generated from OpenRouter /v1/models via GitHub Actions"
   },
@@ -596,6 +596,10 @@
         },
         {
           "id": "minimax/minimax-m3:batch",
+          "description": ""
+        },
+        {
+          "id": "minimax/minimax-m4",
           "description": ""
         },
         {
@@ -1340,10 +1344,6 @@
         },
         {
           "id": "relace/relace-search",
-          "description": ""
-        },
-        {
-          "id": "ricursiveai/ripple-65b-preview",
           "description": ""
         },
         {
