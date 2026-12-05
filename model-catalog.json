@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T20:27:13.342259Z",
+  "updated_at": "2026-12-05T06:35:48.809715Z",
   "metadata": {
     "source": "auto-generated from OpenRouter /v1/models via GitHub Actions"
   },
@@ -56,6 +56,10 @@
         },
         {
           "id": "scaledown/toolcall:free",
+          "description": "free"
+        },
+        {
+          "id": "stealth/tinsel-alpha",
           "description": "free"
         },
         {
