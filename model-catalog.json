@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T19:59:15.511657Z",
+  "updated_at": "2026-12-07T06:51:36.399696Z",
   "metadata": {
     "source": "auto-generated from OpenRouter /v1/models via GitHub Actions"
   },
@@ -10,10 +10,6 @@
         "display_name": "OpenRouter (Full Auto-Updated)"
       },
       "models": [
-        {
-          "id": "baidu/ernie-5.5-flash-preview:free",
-          "description": "free"
-        },
         {
           "id": "google/gemma-4-26b-a4b-it:free",
           "description": "free"
@@ -244,6 +240,10 @@
         },
         {
           "id": "anthropic/claude-sonnet-5:batch",
+          "description": ""
+        },
+        {
+          "id": "baidu/ernie-5.5-flash-preview",
           "description": ""
         },
         {
