@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T01:29:38.209235Z",
+  "updated_at": "2026-12-08T17:49:30.303623Z",
   "metadata": {
     "source": "auto-generated from OpenRouter /v1/models via GitHub Actions"
   },
@@ -20,6 +20,10 @@
         },
         {
           "id": "liquid/lfm-3-1.7b:free",
+          "description": "free"
+        },
+        {
+          "id": "meta/muse-ember-1.1:free",
           "description": "free"
         },
         {
@@ -55,10 +59,6 @@
           "description": "free"
         },
         {
-          "id": "stealth/tinsel-alpha",
-          "description": "free"
-        },
-        {
           "id": "~recursive/flint-latest:free",
           "description": "free"
         },
@@ -87,6 +87,10 @@
           "description": ""
         },
         {
+          "id": "amazon/ergo-1.0:tee",
+          "description": ""
+        },
+        {
           "id": "amazon/nova-2-lite-v1",
           "description": ""
         },
@@ -96,10 +100,6 @@
         },
         {
           "id": "amazon/nova-micro-v1",
-          "description": ""
-        },
-        {
-          "id": "amazon/nova-premier-v1",
           "description": ""
         },
         {
@@ -483,6 +483,14 @@
           "description": ""
         },
         {
+          "id": "google/gemini-nano-banana-2.1:batch",
+          "description": ""
+        },
+        {
+          "id": "google/gemini-nano-banana-3",
+          "description": ""
+        },
+        {
           "id": "google/gemma-3-12b-it",
           "description": ""
         },
@@ -500,6 +508,10 @@
         },
         {
           "id": "google/gemma-4-31b-it",
+          "description": ""
+        },
+        {
+          "id": "google/gemma-4-31b-it:tee",
           "description": ""
         },
         {
@@ -1235,6 +1247,10 @@
           "description": ""
         },
         {
+          "id": "qwen/qwen3.5-27b:tee",
+          "description": ""
+        },
+        {
           "id": "qwen/qwen3.5-35b-a3b",
           "description": ""
         },
@@ -1260,6 +1276,10 @@
         },
         {
           "id": "qwen/qwen3.6-27b",
+          "description": ""
+        },
+        {
+          "id": "qwen/qwen3.6-27b:tee",
           "description": ""
         },
         {
@@ -1300,6 +1320,10 @@
         },
         {
           "id": "qwen/qwen3.8-27b:batch",
+          "description": ""
+        },
+        {
+          "id": "qwen/qwen3.8-27b:tee",
           "description": ""
         },
         {
@@ -1524,10 +1548,6 @@
         },
         {
           "id": "z-ai/glm-5.2",
-          "description": ""
-        },
-        {
-          "id": "z-ai/glm-5.2:tee",
           "description": ""
         },
         {
