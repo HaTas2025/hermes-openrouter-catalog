@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T06:51:36.399696Z",
+  "updated_at": "2026-12-08T01:29:38.209235Z",
   "metadata": {
     "source": "auto-generated from OpenRouter /v1/models via GitHub Actions"
   },
@@ -495,6 +495,10 @@
           "description": ""
         },
         {
+          "id": "google/gemma-4-26b-a4b-it:tee",
+          "description": ""
+        },
+        {
           "id": "google/gemma-4-31b-it",
           "description": ""
         },
@@ -516,6 +520,10 @@
         },
         {
           "id": "inclusionai/ling-3.2-air",
+          "description": ""
+        },
+        {
+          "id": "inclusionai/ling-3.2-flash",
           "description": ""
         },
         {
@@ -1319,6 +1327,10 @@
           "description": ""
         },
         {
+          "id": "qwen/qwen4-35b-a3b:tee",
+          "description": ""
+        },
+        {
           "id": "qwen/qwen4-max",
           "description": ""
         },
@@ -1384,6 +1396,10 @@
         },
         {
           "id": "thinkingmachines/inkling-2-mini",
+          "description": ""
+        },
+        {
+          "id": "thinkingmachines/inkling-2-mini:tee",
           "description": ""
         },
         {
@@ -1503,7 +1519,15 @@
           "description": ""
         },
         {
+          "id": "z-ai/glm-5.1:tee",
+          "description": ""
+        },
+        {
           "id": "z-ai/glm-5.2",
+          "description": ""
+        },
+        {
+          "id": "z-ai/glm-5.2:tee",
           "description": ""
         },
         {
