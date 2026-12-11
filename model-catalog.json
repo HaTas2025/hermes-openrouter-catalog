@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T13:32:07.421685Z",
+  "updated_at": "2026-12-11T08:58:11.704109Z",
   "metadata": {
     "source": "auto-generated from OpenRouter /v1/models via GitHub Actions"
   },
@@ -1392,10 +1392,6 @@
         },
         {
           "id": "stepfun/step-5",
-          "description": ""
-        },
-        {
-          "id": "tencent/hy3",
           "description": ""
         },
         {
