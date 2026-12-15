@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T07:26:36.452115Z",
+  "updated_at": "2026-12-15T09:40:36.675341Z",
   "metadata": {
     "source": "auto-generated from OpenRouter /v1/models via GitHub Actions"
   },
@@ -55,7 +55,15 @@
           "description": "free"
         },
         {
+          "id": "z-ai/glm-5.3:free",
+          "description": "free"
+        },
+        {
           "id": "~recursive/flint-latest:free",
+          "description": "free"
+        },
+        {
+          "id": "~z-ai/glm-latest:free",
           "description": "free"
         },
         {
@@ -344,6 +352,10 @@
         },
         {
           "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+          "description": ""
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214",
           "description": ""
         },
         {
