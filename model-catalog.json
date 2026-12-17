@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-17T12:34:30.518337Z",
+  "updated_at": "2026-12-17T21:52:07.130440Z",
   "metadata": {
     "source": "auto-generated from OpenRouter /v1/models via GitHub Actions"
   },
@@ -668,6 +668,14 @@
         },
         {
           "id": "mistralai/ministral-8b-2512:batch",
+          "description": ""
+        },
+        {
+          "id": "mistralai/mistral-5-flash",
+          "description": ""
+        },
+        {
+          "id": "mistralai/mistral-5-nano",
           "description": ""
         },
         {
