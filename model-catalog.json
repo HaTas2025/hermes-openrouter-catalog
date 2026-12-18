@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T12:09:30.948102Z",
+  "updated_at": "2026-12-18T21:40:53.732415Z",
   "metadata": {
     "source": "auto-generated from OpenRouter /v1/models via GitHub Actions"
   },
@@ -491,6 +491,14 @@
           "description": ""
         },
         {
+          "id": "google/gemini-helium",
+          "description": ""
+        },
+        {
+          "id": "google/gemini-helium:batch",
+          "description": ""
+        },
+        {
           "id": "google/gemini-nano-banana-2.1",
           "description": ""
         },
@@ -748,6 +756,10 @@
         },
         {
           "id": "motif-technologies/motif-3",
+          "description": ""
+        },
+        {
+          "id": "nex-agi/nex-ic",
           "description": ""
         },
         {
@@ -1611,7 +1623,7 @@
           "description": ""
         },
         {
-          "id": "~google/gemini-hydrogen-latest",
+          "id": "~google/gemini-helium-latest",
           "description": ""
         },
         {
