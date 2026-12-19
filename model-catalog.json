@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T21:40:53.732415Z",
+  "updated_at": "2026-12-19T04:19:46.065216Z",
   "metadata": {
     "source": "auto-generated from OpenRouter /v1/models via GitHub Actions"
   },
@@ -40,6 +40,10 @@
         },
         {
           "id": "openrouter/free",
+          "description": "free"
+        },
+        {
+          "id": "prime-intellect/intellect-4:free",
           "description": "free"
         },
         {
@@ -88,6 +92,10 @@
         },
         {
           "id": "amazon/ergo-1.0",
+          "description": ""
+        },
+        {
+          "id": "amazon/ergo-1.0:batch",
           "description": ""
         },
         {
@@ -356,6 +364,10 @@
         },
         {
           "id": "deepseek/deepseek-v4.1-flash-1214",
+          "description": ""
+        },
+        {
+          "id": "deepseek/deepseek-v4.1-flash-1214:batch",
           "description": ""
         },
         {
@@ -752,6 +764,10 @@
         },
         {
           "id": "moonshotai/kimi-k3:batch",
+          "description": ""
+        },
+        {
+          "id": "moonshotai/kimi-k3:tee",
           "description": ""
         },
         {
@@ -1171,6 +1187,10 @@
           "description": ""
         },
         {
+          "id": "prime-intellect/intellect-4",
+          "description": ""
+        },
+        {
           "id": "prism-ml/ternary-bonsai-2-27b",
           "description": ""
         },
@@ -1495,15 +1515,7 @@
           "description": ""
         },
         {
-          "id": "z-ai/glm-4.5",
-          "description": ""
-        },
-        {
           "id": "z-ai/glm-4.5-air",
-          "description": ""
-        },
-        {
-          "id": "z-ai/glm-4.5v",
           "description": ""
         },
         {
@@ -1524,10 +1536,6 @@
         },
         {
           "id": "z-ai/glm-5",
-          "description": ""
-        },
-        {
-          "id": "z-ai/glm-5-turbo",
           "description": ""
         },
         {
@@ -1636,6 +1644,10 @@
         },
         {
           "id": "~moonshotai/kimi-latest",
+          "description": ""
+        },
+        {
+          "id": "~moonshotai/kimi-latest:tee",
           "description": ""
         },
         {
