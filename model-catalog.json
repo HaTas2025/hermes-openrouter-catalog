@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T11:37:39.560732Z",
+  "updated_at": "2026-12-19T16:39:46.766627Z",
   "metadata": {
     "source": "auto-generated from OpenRouter /v1/models via GitHub Actions"
   },
@@ -608,6 +608,10 @@
         },
         {
           "id": "meta/muse-ember-1.1",
+          "description": ""
+        },
+        {
+          "id": "meta/muse-glimmer-1.5",
           "description": ""
         },
         {
