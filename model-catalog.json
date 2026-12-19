@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T04:19:46.065216Z",
+  "updated_at": "2026-12-19T11:37:39.560732Z",
   "metadata": {
     "source": "auto-generated from OpenRouter /v1/models via GitHub Actions"
   },
@@ -1368,6 +1368,10 @@
         },
         {
           "id": "qwen/qwen4-35b-a3b",
+          "description": ""
+        },
+        {
+          "id": "qwen/qwen4-35b-a3b:batch",
           "description": ""
         },
         {
