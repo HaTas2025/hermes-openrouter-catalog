@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T13:39:06.512997Z",
+  "updated_at": "2026-12-22T22:49:02.885733Z",
   "metadata": {
     "source": "auto-generated from OpenRouter /v1/models via GitHub Actions"
   },
@@ -52,10 +52,6 @@
         },
         {
           "id": "recursive/flint-v1.1:free",
-          "description": "free"
-        },
-        {
-          "id": "scaledown/toolcall-fast:free",
           "description": "free"
         },
         {
@@ -231,6 +227,10 @@
           "description": ""
         },
         {
+          "id": "anthropic/claude-opus-5.6:batch",
+          "description": ""
+        },
+        {
           "id": "anthropic/claude-opus-5:batch",
           "description": ""
         },
@@ -260,6 +260,10 @@
         },
         {
           "id": "anthropic/claude-sonnet-5.6",
+          "description": ""
+        },
+        {
+          "id": "anthropic/claude-sonnet-5.6:batch",
           "description": ""
         },
         {
@@ -563,10 +567,6 @@
           "description": ""
         },
         {
-          "id": "inclusionai/ling-3.0-flash",
-          "description": ""
-        },
-        {
           "id": "inclusionai/ling-3.1-flash",
           "description": ""
         },
@@ -796,10 +796,6 @@
         },
         {
           "id": "nex-agi/nex-ic",
-          "description": ""
-        },
-        {
-          "id": "nvidia/nemotron-3-nano-30b-a3b",
           "description": ""
         },
         {
@@ -1432,6 +1428,10 @@
         },
         {
           "id": "sakana/sakana-namazu",
+          "description": ""
+        },
+        {
+          "id": "scaledown/toolcall-fast",
           "description": ""
         },
         {
