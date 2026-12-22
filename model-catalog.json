@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-22T00:09:44.648987Z",
+  "updated_at": "2026-12-22T13:39:06.512997Z",
   "metadata": {
     "source": "auto-generated from OpenRouter /v1/models via GitHub Actions"
   },
@@ -40,6 +40,10 @@
         },
         {
           "id": "openrouter/free",
+          "description": "free"
+        },
+        {
+          "id": "particle-ai/particle-1:free",
           "description": "free"
         },
         {
