@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-21T14:30:45.535254Z",
+  "updated_at": "2026-12-22T00:09:44.648987Z",
   "metadata": {
     "source": "auto-generated from OpenRouter /v1/models via GitHub Actions"
   },
@@ -223,6 +223,10 @@
           "description": ""
         },
         {
+          "id": "anthropic/claude-opus-5.6",
+          "description": ""
+        },
+        {
           "id": "anthropic/claude-opus-5:batch",
           "description": ""
         },
@@ -248,6 +252,10 @@
         },
         {
           "id": "anthropic/claude-sonnet-5.5:batch",
+          "description": ""
+        },
+        {
+          "id": "anthropic/claude-sonnet-5.6",
           "description": ""
         },
         {
@@ -764,6 +772,10 @@
         },
         {
           "id": "moonshotai/kimi-k3.1-pro:batch",
+          "description": ""
+        },
+        {
+          "id": "moonshotai/kimi-k3.1-pro:tee",
           "description": ""
         },
         {
@@ -1427,6 +1439,10 @@
           "description": ""
         },
         {
+          "id": "subquadratic/subq-savant-1.5",
+          "description": ""
+        },
+        {
           "id": "tencent/hy4",
           "description": ""
         },
@@ -1668,6 +1684,10 @@
         },
         {
           "id": "~moonshotai/kimi-pro-latest",
+          "description": ""
+        },
+        {
+          "id": "~moonshotai/kimi-pro-latest:tee",
           "description": ""
         },
         {
