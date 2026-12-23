@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T13:17:03.066834Z",
+  "updated_at": "2026-12-23T22:39:43.842043Z",
   "metadata": {
     "source": "auto-generated from OpenRouter /v1/models via GitHub Actions"
   },
@@ -1432,6 +1432,10 @@
         },
         {
           "id": "sakana/sakana-namazu",
+          "description": ""
+        },
+        {
+          "id": "scaledown/toolcall-fast",
           "description": ""
         },
         {
