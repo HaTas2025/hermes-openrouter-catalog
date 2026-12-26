@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T12:36:27.934747Z",
+  "updated_at": "2026-12-26T21:29:40.353268Z",
   "metadata": {
     "source": "auto-generated from OpenRouter /v1/models via GitHub Actions"
   },
@@ -739,6 +739,10 @@
           "description": ""
         },
         {
+          "id": "mistralai/mistral-nemo:tee",
+          "description": ""
+        },
+        {
           "id": "mistralai/mistral-small-2603",
           "description": ""
         },
@@ -792,10 +796,6 @@
         },
         {
           "id": "moonshotai/kimi-k3:batch",
-          "description": ""
-        },
-        {
-          "id": "moonshotai/kimi-k3:tee",
           "description": ""
         },
         {
@@ -1247,6 +1247,10 @@
           "description": ""
         },
         {
+          "id": "qwen/qwen3-30b-a3b-instruct-2507:tee",
+          "description": ""
+        },
+        {
           "id": "qwen/qwen3-32b",
           "description": ""
         },
@@ -1267,6 +1271,10 @@
           "description": ""
         },
         {
+          "id": "qwen/qwen3-coder-next:tee",
+          "description": ""
+        },
+        {
           "id": "qwen/qwen3-next-80b-a3b-instruct",
           "description": ""
         },
@@ -1276,6 +1284,10 @@
         },
         {
           "id": "qwen/qwen3-vl-30b-a3b-instruct",
+          "description": ""
+        },
+        {
+          "id": "qwen/qwen3-vl-30b-a3b-instruct:tee",
           "description": ""
         },
         {
@@ -1692,10 +1704,6 @@
         },
         {
           "id": "~moonshotai/kimi-latest",
-          "description": ""
-        },
-        {
-          "id": "~moonshotai/kimi-latest:tee",
           "description": ""
         },
         {
