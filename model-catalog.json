@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-26T21:29:40.353268Z",
+  "updated_at": "2026-12-27T04:47:33.380279Z",
   "metadata": {
     "source": "auto-generated from OpenRouter /v1/models via GitHub Actions"
   },
@@ -336,6 +336,10 @@
         },
         {
           "id": "deepseek/deepseek-v3.2-exp",
+          "description": ""
+        },
+        {
+          "id": "deepseek/deepseek-v3.2:tee",
           "description": ""
         },
         {
@@ -1172,6 +1176,10 @@
         },
         {
           "id": "openai/gpt-oss-120b:batch",
+          "description": ""
+        },
+        {
+          "id": "openai/gpt-oss-120b:tee",
           "description": ""
         },
         {
